@@ -1,4 +1,4 @@
-# contador-cliques
+# contador-de-cliques
 
 Projeto de contador de cliques desenvolvido com React, como parte do Desafio do Projeto de Certificação 1 da Trilha 3 do curso DEVStart do SENAI.
 
